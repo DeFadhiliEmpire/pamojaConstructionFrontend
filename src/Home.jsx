@@ -179,7 +179,7 @@ function HomePage() {
             Recent Projects
           </h1>
           <button
-            onClick={() => onNav("/projects")}
+            onClick={() =>{ onNav("/projects"); window.scrollTo({top:0,behavior:"smooth"});}}
             className="text-yellow-600 text-sm flex items-center font-semibold"
           >
             VIEW ALL PROJECTS{" "}
